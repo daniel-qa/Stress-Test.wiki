@@ -1,3 +1,6 @@
+
+[Test script examples](https://learning.postman.com/docs/writing-scripts/script-references/test-examples/)
+
 這時候使用右手邊的 Test Scripts 來建立測試，測試code如下
 
 postman 的測試 code 都是由 javascript 所撰寫
