@@ -1,1 +1,20 @@
-Welcome to the Stress-Test wiki!
+# 網站速度測試
+
+網站速度測試可以幫助您分析什麼？[#](https://www.keycdn.com/blog/website-speed-test-tools#what-can-a-website-speed-test-help-you-analyze)
+以下是使用網站速度測試工具的幾種常見方式：
+
+```
+查明哪些網站資產導致加載時間緩慢
+
+檢測阻塞渲染的 JavaScript/CSS
+
+第一個字節的測試時間（[TTFB](https://www.keycdn.com/blog/a-slow-website-time-to-first-byte-ttfb)）
+
+分析總加載時間、頁面大小和請求計數
+[分析 HTTP 標頭](https://www.keycdn.com/blog/http-cache-headers)
+
+衡量 CDN 的性能
+
+驗證您的 CDN 是否正在快速加載正確的資產
+
+```
