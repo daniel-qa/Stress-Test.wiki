@@ -19,3 +19,5 @@
 驗證您的 CDN 是否正在快速加載正確的資產
 
 ```
+## 網站速度概念
+![](https://www.keycdn.com/img/blog/speed-test-concepts.webp)
