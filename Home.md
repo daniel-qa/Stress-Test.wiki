@@ -1,6 +1,6 @@
 # JMeter
 
-### [Linux 安裝JMeter]()
+### [Linux 安裝JMeter](https://github.com/daniel-qa/Stress-Test/wiki/Linux-%E5%AE%89%E8%A3%9DJMeter)
 ### [Non-GUI Mode](https://github.com/daniel-qa/Stress-Test/wiki/JMeter-Non-GUI-Mode#jmeter-non-gui-mode)
 
 
