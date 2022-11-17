@@ -1,5 +1,9 @@
 ## 1、JDK的安装
 
+* [how to install java 8 in ubuntu 16.04?](https://askubuntu.com/questions/762999/how-to-install-java-8-in-ubuntu-16-04)
+```
+sudo apt-get install openjdk-8*
+```
 
 ## 2、Jmeter的安装：
 
