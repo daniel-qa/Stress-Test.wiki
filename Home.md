@@ -5,7 +5,7 @@
 ### [Non-GUI Mode](https://github.com/daniel-qa/Stress-Test/wiki/JMeter-Non-GUI-Mode#jmeter-non-gui-mode)
 
 ## 進階
-### 效能調校]()
+### [效能調校](https://github.com/daniel-qa/Stress-Test/wiki/JMeter-%E6%A0%A1%E8%83%BD%E8%AA%BF%E6%A0%A1)
 
 # 網站速度測試
 
