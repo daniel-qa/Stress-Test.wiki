@@ -12,7 +12,7 @@ jmeter -n -t your_script.jmx
 ```
 jmeter -n -t my_test.jmx -l log.jtl
 ``` 
-> 用 excel 就可以查看
+> 用 excel 就可以查看 log.jtl
 
 * 參數說明 
 ```
