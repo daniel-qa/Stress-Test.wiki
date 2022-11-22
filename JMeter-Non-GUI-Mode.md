@@ -12,6 +12,8 @@ jmeter -n -t your_script.jmx
 ```
 jmeter -n -t my_test.jmx -l log.jtl
 ``` 
+> 用 excel 就可以查看
+
 * 參數說明 
 ```
 -n - tells JMeter to run in non-GUI mode
