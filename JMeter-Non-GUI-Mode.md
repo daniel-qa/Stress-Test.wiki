@@ -9,7 +9,9 @@ You can execute JMeter test from the command line. It is as simple as
 ``` 
 jmeter -n -t your_script.jmx
 ```
- 
+```
+jmeter -n -t my_test.jmx -l log.jtl
+``` 
 * 參數說明 
 ```
 -n - tells JMeter to run in non-GUI mode
