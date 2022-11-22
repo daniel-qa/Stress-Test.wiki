@@ -10,7 +10,6 @@ https://ithelp.ithome.com.tw/articles/10212103
 3xx 重新定向 (轉址)
 4xx 客戶端 錯誤 (無法完成請求)
 5xx 伺服器端 錯誤
-
 ```
 ## 常見 Status Code
 ```
