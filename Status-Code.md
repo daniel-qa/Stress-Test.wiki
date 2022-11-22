@@ -61,8 +61,11 @@ Application App Header + UserData
 TCP 將資料切成很多個封包，缺少了會無法使用
 IP 紀錄要送到哪裡
 Ethernet 網路設備 Header
-網址 與 IP 轉換
+
+## 網址 與 IP 轉換
+```
 打網址 會透過 DNS Server 取得相應 IP
 透過該 IP 連到 目標伺服器
 DNS Server 紀錄著 網域名稱 & 對應IP的資料
-後端運作流程
+```
+## 後端運作流程
